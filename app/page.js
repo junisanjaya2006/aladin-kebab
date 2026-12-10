@@ -24,7 +24,7 @@ export default async function Home() {
       <header>
         <p className="eyebrow">KATALOG PRODUK</p>
         <h1>Aladin Kebab</h1>
-        <p className="sub">Kebab dan jajanan hangat, dibuat segar setiap hari.</p>
+        <p className="sub">Promo hari ini: beli 2 kebab gratis 1 es teh manis!</p>
       </header>
 
       <div className="grid">
